@@ -28,4 +28,4 @@ Funcionalidades:
 
 5. Gerar relatório final — imprime resumo, detalhes das reprovações e status das caixas.
 
-6. Sair — encerra o sistema.# quality-control-python
+6. Sair — encerra o sistema.
